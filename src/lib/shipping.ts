@@ -3,7 +3,7 @@ export type DeliveryMethod = "ADDRESS" | "EASYBOX";
 /** Taxe de livrare (RON), per comandă. */
 export const SHIPPING_RON: Record<DeliveryMethod, number> = {
     ADDRESS: 25,
-    EASYBOX: 18,
+    EASYBOX: 20,
 };
 
 /** Mulți clienți cred că la easybox se poate plăti cash - lockerele acceptă doar card. */
